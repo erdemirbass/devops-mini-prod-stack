@@ -1,0 +1,10 @@
+# Global
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+
+# Node
+**/node_modules
+**/coverage
